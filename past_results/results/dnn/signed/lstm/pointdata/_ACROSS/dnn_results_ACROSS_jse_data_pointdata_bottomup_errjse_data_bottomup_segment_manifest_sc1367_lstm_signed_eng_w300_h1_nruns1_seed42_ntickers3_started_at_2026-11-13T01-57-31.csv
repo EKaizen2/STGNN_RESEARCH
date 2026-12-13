@@ -1,0 +1,3 @@
+tickers,reporting_scope,nruns_aggregated,Output,Test RMSE mean,Test RMSE std,Test sMAPE mean (%),Test sMAPE std (%),Test MAE mean,Test MAE std,TVR mean,TVR std,SVR mean,SVR std
+VALJ.J;VODJ.J;WHLJ.J,mean_std_across_independent_training_runs,1,slope,89.85219644611387,0.0,128.41384624813392,0.0,89.85219644611387,0.0,0.02596610607777472,0.0,0.0144872640666727,0.0
+VALJ.J;VODJ.J;WHLJ.J,mean_std_across_independent_training_runs,1,duration,2.184093403825151,0.0,40.53988471010036,0.0,2.184093403825151,0.0,,,,

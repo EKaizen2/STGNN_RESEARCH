@@ -9,11 +9,11 @@ __pycache__/
 *.pth
 checkpoints/
 
-# Generated datasets, plots, logs, and experiment outputs
+# Large regenerable datasets
 processed_data/
-plots/
-results/
-past_results/
-logs/
 *.pkl
+
+# Training / search logs (keep results and plots tracked)
+logs/
+past_results/logs/
 *.log

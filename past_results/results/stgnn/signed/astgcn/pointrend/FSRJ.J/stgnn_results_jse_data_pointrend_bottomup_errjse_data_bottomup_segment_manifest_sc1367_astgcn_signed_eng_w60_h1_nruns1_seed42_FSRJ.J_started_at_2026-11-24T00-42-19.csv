@@ -1,0 +1,3 @@
+ticker,spatial_mode,segmentation_method,segment_manifest,s_common,Output,Test RMSE mean,Test RMSE std,Test sMAPE mean (%),Test sMAPE std (%),Test MAE mean,Test MAE std,Test TVR mean,Test TVR std,Test SVR mean,Test SVR std,Elapsed Time (s)
+FSRJ.J,full,bottomup,jse_data_bottomup_segment_manifest,1367,slope,86.70340892133494,0.0,181.27864774492977,0.0,86.70340892133494,0.0,0.006495813810641236,0.0,3.44074713345332e-05,0.0,11260.813598155975
+FSRJ.J,full,bottomup,jse_data_bottomup_segment_manifest,1367,duration,1.1438157655097343,0.0,32.906957091247364,0.0,1.1438157655097343,0.0,,,,,11260.813598155975
