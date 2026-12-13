@@ -1,0 +1,262 @@
+{
+    "bohb_lstm_regressor": {
+        "n_cells": [300],
+        "batch_size": 500,
+        "n_layers_per_lstm": 1,
+        "dropout": 0.1,
+        "n_epochs": 120,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "walkforward_params": {
+            "train_percent": 30,
+            "val_percent": 10,
+            "slope_weight": 0.7,
+            "duration_weight": 0.3,
+            "early_stopping_patience": 30,
+            "min_delta": 0.001,
+            "huber_delta_slope_deg": 10
+        },
+        "dataset_params": {
+            "jse_data": {
+                "window_size": 60,
+                "raw_data_filename": "datasets/jse_data.csv"
+            }
+        }
+    },
+    "tcgpn": {
+        "model_params": {
+            "dropout": 0.1,
+            "end_channels": 64,
+            "input_embedding_temporal_hidden_dim": 64,
+            "input_embedding_temporal_out_dim": 64,
+            "gat_output_dim": 64,
+            "num_head": 2,
+            "transformer_encoder_hidden_dim": 64,
+            "transformer_encoder_output_dim": 64,
+            "transformer_encoder_head_num": 2,
+            "transformer_encoder_use_mask": true,
+            "transformer_decoder_hidden_dim": 64,
+            "transformer_decoder_output_dim": 64,
+            "transformer_decoder_head_num": 2,
+            "transformer_decoder_use_mask": true,
+            "gen_graph_hidden_dim": 64,
+            "output_hidden_dim": 64
+        },
+        "training_params": {
+            "learning_rate": 0.001,
+            "weight_decay": 0.0001,
+            "batch_size": 256,
+            "n_epochs": 50
+        },
+        "walkforward_params": {
+            "train_percent": 20,
+            "val_percent": 10,
+            "slope_weight": 0.7,
+            "duration_weight": 0.3,
+            "early_stopping_patience": 20,
+            "min_delta": 0.001,
+            "huber_delta_slope_deg": 10
+        },
+        "dataset_params": {
+            "jse_data": {
+                "window_size": 21,
+                "raw_data_filename": "datasets/jse_data.csv"
+            }
+        }
+    },
+    "gwn": {
+        "model_params": {
+            "dropout": 0.1,
+            "gcn_bool": true,
+            "adapt_adj": true,
+            "residual_channels": 64,
+            "dilation_channels": 64,
+            "skip_channels": 128,
+            "end_channels": 256,
+            "kernel_size": 1,
+            "blocks": 2,
+            "layers": 1
+        },
+        "training_params": {
+            "learning_rate": 0.010,
+            "weight_decay": 0.0001,
+            "batch_size": 256,
+            "n_epochs": 70
+        },
+        "walkforward_params": {
+            "train_percent": 30,
+            "val_percent": 10,
+            "slope_weight": 0.7,
+            "duration_weight": 0.3,
+            "early_stopping_patience": 30,
+            "min_delta": 0.001,
+            "huber_delta_slope_deg": 10
+        },
+        "dataset_params": {
+            "jse_data": {
+                "window_size": 60,
+                "raw_data_filename": "datasets/jse_data.csv"
+            }
+        }
+    },
+    "astgcn": {
+        "model_params": {
+            "dropout": 0.1,
+            "end_channels": 128,
+            "K": 3,
+            "num_of_chev_filters": 128,
+            "num_of_time_filters": 128,
+            "time_conv_strides": 1
+        },
+        "training_params": {
+            "learning_rate": 0.001,
+            "weight_decay": 0.0001,
+            "batch_size": 128,
+            "n_epochs": 70
+        },
+        "walkforward_params": {
+            "train_percent": 30,
+            "val_percent": 10,
+            "slope_weight": 0.7,
+            "duration_weight": 0.3,
+            "early_stopping_patience": 30,
+            "min_delta": 0.001,
+            "huber_delta_slope_deg": 10
+        },
+        "dataset_params": {
+            "jse_data": {
+                "window_size": 60,
+                "raw_data_filename": "datasets/jse_data.csv"
+            }
+        }
+    },
+    "stgat": {
+        "model_params": {
+            "hidden_channels": 128,
+            "out_channels": 64,
+            "heads": 4,
+            "num_layers": 3,
+            "kernel_size": 3,
+            "dropout": 0.2,
+            "industry_alpha": 0.0,
+            "adapt_adj": true,
+            "adaptive_weight": 1.0,
+            "graph_top_k": 8
+        },
+        "training_params": {
+            "learning_rate": 0.0003,
+            "weight_decay": 0.0001,
+            "batch_size": 128,
+            "n_epochs": 70
+        },
+        "walkforward_params": {
+            "train_percent": 30,
+            "val_percent": 10,
+            "slope_weight": 0.7,
+            "duration_weight": 0.3,
+            "early_stopping_patience": 30,
+            "min_delta": 0.001,
+            "huber_delta_slope_deg": 10
+        },
+        "dataset_params": {
+            "jse_data": {
+                "window_size": 60,
+                "raw_data_filename": "datasets/jse_data.csv"
+            }
+        }
+    },
+    "dygraphformer": {
+        "model_params": {
+            "embed_dim": 96,
+            "num_layers": 2,
+            "num_heads": 4,
+            "seg_len": 7,
+            "num_subgraphs": 2,
+            "dropout": 0.05
+        },
+        "training_params": {
+            "learning_rate": 0.001,
+            "weight_decay": 0.0001,
+            "batch_size": 128,
+            "n_epochs": 70
+        },
+        "walkforward_params": {
+            "train_percent": 30,
+            "val_percent": 10,
+            "slope_weight": 0.7,
+            "duration_weight": 0.3,
+            "early_stopping_patience": 30,
+            "min_delta": 0.001,
+            "huber_delta_slope_deg": 10
+        },
+        "dataset_params": {
+            "jse_data": {
+                "window_size": 60,
+                "raw_data_filename": "datasets/jse_data.csv"
+            }
+        }
+    },
+    "magnet": {
+        "model_params": {
+            "dim": 64,
+            "num_MAGE": 2,
+            "num_experts": 4,
+            "num_heads_mha": 4,
+            "num_F2DAttn": 1,
+            "num_channels": 8,
+            "num_heads_CausalMHA": 4,
+            "num_TCH": 1,
+            "TopK": 32,
+            "M1": 64,
+            "num_S2DAttn": 1,
+            "num_GPH": 1,
+            "M2": 32,
+            "dropout": 0.1
+        },
+        "training_params": {
+            "learning_rate": 0.001,
+            "weight_decay": 0.0001,
+            "batch_size": 128,
+            "n_epochs": 100
+        },
+        "walkforward_params": {
+            "train_percent": 20,
+            "val_percent": 10,
+            "slope_weight": 0.7,
+            "duration_weight": 0.3,
+            "early_stopping_patience": 50,
+            "min_delta": 0.001,
+            "huber_delta_slope_deg": 10
+        },
+        "dataset_params": {
+            "jse_data": {
+                "window_size": 21,
+                "raw_data_filename": "datasets/jse_data.csv"
+            }
+        }
+    },
+    "tcn": {
+        "num_channels": [300],
+        "kernel_size": 1,
+        "dropout": 0.1,
+        "batch_size": 500,
+        "n_epochs": 100,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "walkforward_params": {
+            "train_percent": 30,
+            "val_percent": 10,
+            "slope_weight": 0.7,
+            "duration_weight": 0.3,
+            "early_stopping_patience": 50,
+            "min_delta": 0.001,
+            "huber_delta_slope_deg": 10
+        },
+        "dataset_params": {
+            "jse_data": {
+                "window_size": 60,
+                "raw_data_filename": "datasets/jse_data.csv"
+            }
+        }
+    }
+}

@@ -1,0 +1,49 @@
+{
+    "pipeline": "dnn",
+    "ticker": "EXXJ.J",
+    "algorithm": "lstm",
+    "feature": "trend",
+    "feature_mode": "eng",
+    "dataset": "jse_data",
+    "segmentation_method": "bottomup",
+    "segment_manifest": "jse_data_bottomup_segment_manifest",
+    "s_common": 1367,
+    "per_ticker_error": 74056.84692262442,
+    "slope_mode": "signed",
+    "window_size": 21,
+    "horizon": 1,
+    "seed": 42,
+    "selected_on": "2026-10-30T08-27-24",
+    "best_combo": {
+        "n_cells": [
+            128,
+            256,
+            512
+        ],
+        "n_layers_per_lstm": 2,
+        "dropout": 0.2,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0,
+        "batch_size": 512,
+        "n_epochs": 300
+    },
+    "selected_model_params": {
+        "input_dim": 11,
+        "output_dim": 2,
+        "n_cells": [
+            128,
+            256,
+            512
+        ],
+        "batch_size": 500,
+        "n_layers_per_lstm": 2,
+        "dropout": 0.2,
+        "n_epochs": 300,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "horizon": 1,
+        "verbose": true
+    },
+    "best_avg_val_loss": 42.24887270474176,
+    "grid_trials": 40
+}

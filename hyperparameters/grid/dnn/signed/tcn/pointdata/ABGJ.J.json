@@ -1,0 +1,49 @@
+{
+    "pipeline": "dnn",
+    "ticker": "ABGJ.J",
+    "algorithm": "tcn",
+    "feature": "pointdata",
+    "feature_mode": "eng",
+    "dataset": "jse_data",
+    "segmentation_method": "bottomup",
+    "segment_manifest": "jse_data_bottomup_segment_manifest",
+    "s_common": 1367,
+    "per_ticker_error": 82444.79029492891,
+    "slope_mode": "signed",
+    "window_size": 21,
+    "horizon": 1,
+    "seed": 42,
+    "selected_on": "2026-10-27T19-59-21",
+    "best_combo": {
+        "num_channels": [
+            32,
+            64,
+            128
+        ],
+        "kernel_size": 1,
+        "dropout": 0.1,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0,
+        "batch_size": 500,
+        "n_epochs": 1
+    },
+    "selected_model_params": {
+        "input_dim": 7,
+        "output_dim": 2,
+        "num_channels": [
+            32,
+            64,
+            128
+        ],
+        "kernel_size": 1,
+        "dropout": 0.1,
+        "batch_size": 500,
+        "n_epochs": 1,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "horizon": 1,
+        "verbose": true
+    },
+    "best_avg_val_loss": 46.079789561416355,
+    "grid_trials": 1
+}

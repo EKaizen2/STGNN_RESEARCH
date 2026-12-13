@@ -1,0 +1,19 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.venv_dnn/
+.venv/
+
+# Saved model checkpoints
+*.pt
+*.pth
+checkpoints/
+
+# Generated datasets, plots, logs, and experiment outputs
+processed_data/
+plots/
+results/
+past_results/
+logs/
+*.pkl
+*.log
