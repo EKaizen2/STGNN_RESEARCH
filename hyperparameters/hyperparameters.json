@@ -18,7 +18,7 @@
         },
         "dataset_params": {
             "jse_data": {
-                "window_size": 60,
+                "window_size": 21,
                 "raw_data_filename": "datasets/jse_data.csv"
             }
         }
@@ -248,13 +248,13 @@
             "val_percent": 10,
             "slope_weight": 0.7,
             "duration_weight": 0.3,
-            "early_stopping_patience": 50,
+            "early_stopping_patience": 40,
             "min_delta": 0.001,
             "huber_delta_slope_deg": 10
         },
         "dataset_params": {
             "jse_data": {
-                "window_size": 60,
+                "window_size": 21,
                 "raw_data_filename": "datasets/jse_data.csv"
             }
         }
